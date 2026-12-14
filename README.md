@@ -35,6 +35,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Canva | [Tldraw](https://tldraw.com/) |
 | Lightroom | [Darktable](https://www.darktable.org/), [RawTherapee](https://rawtherapee.com/), [LightCraft](https://getartcraft.com/apps/lightcraft) |
 | InDesign | [DesignCraft](https://getartcraft.com/apps/designcraft), [Scribus](https://www.scribus.net/) |
+| RapidResizer / StencilPro | [Thermal Tattoo Stencil PDF Calibrator](https://github.com/soler-yang/thermal-tattoo-stencil-pdf-calibrator) (partial — 1:1 PostScript 72 pt/in thermal stencil sizing & PDF calibration) |
 
 ## 3D Modeling & CAD
 
