@@ -19,6 +19,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 - [Content & Publishing](#content--publishing)
 - [Finance](#finance)
 - [Education](#education)
+- [Health](#health)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -176,6 +177,12 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Duolingo | [LibreLingo](https://github.com/kantord/LibreLingo) |
 
 ---
+
+## Health
+
+| Commercial Software | Open-source Alternative |
+|---|---|
+| [InsideTracker](https://www.insidetracker.com/) | [Bloodboy](https://github.com/ashugaev/bloodboy-biomarkers-tracker) |
 
 ## Contributing
 
